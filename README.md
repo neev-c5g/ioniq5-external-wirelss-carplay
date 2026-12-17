@@ -1,3 +1,6 @@
+> **이 올인원에 들어 있던 CarPlay 음소거 시 일시정지와 WARMER 팝업은 [New Generation Theme for 5W](https://github.com/neev-c5g/new-gen-theme-for-5w)로 통합되었습니다.**
+> 외장 동글 무선 CarPlay·Android Auto의 최신 버전은 [hmgapi-wireless-cp-aa](https://github.com/neev-c5g/hmgapi-wireless-cp-aa/releases/latest)에서 받습니다. 안내: <https://neev-c5g.github.io/new-gen-theme-for-5w/dongle.html>. 이 저장소는 더 이상 업데이트하지 않습니다.
+
 # IONIQ 5 무선 CarPlay (외장 USB 동글)
 
 **올인원 1.1.3:** [USB 준비 도구와 안내](https://github.com/b-lack-kr/ioniq5-external-wirelss-carplay/releases/tag/v1.1.3). Mac 또는 Windows에서 Python 설치 없이 준비 스크립트를 실행합니다. 1.1.3 안내 수정은 실차 검증 전이며 Windows USB 작성은 실제 Windows 검증 전입니다. 아래 설명은 기존 1.0.3에 대한 내용입니다.
